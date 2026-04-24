@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0a0a0a;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: #1a1a1a;
+    padding: 50px;
+    border-radius: 10px;
+    width: 450px;
+    text-align: center;
+}
+
+.form-title {
+    color: white;
+    margin-bottom: 35px;
+    font-size: 36px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #333;
+    border-radius: 5px;
+    font-size: 16px;
+    background: #2a2a2a;
+    color: white;
+    outline: none;
+}
+
+.input-group input:focus {
+    border-color: #E1D4C1;
+}
+
+.input-group input::placeholder {
+    color: #888;
+}
+
+.btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 10px;
+    background: #E1D4C1;
+    color: #1a1a1a;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #c9a87b;
+}
+
+.links {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.links p {
+    color: white;
+    margin-bottom: 12px;
+}
+
+.links button {
+    background: transparent;
+    border: 1px solid #E1D4C1;
+    padding: 10px 30px;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+
+.links button:hover {
+    background: #E1D4C1;
+    color: #1a1a1a;
+}
+
+.info-text {
+    color: #aaa;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.delete-warning {
+    color: #ff9800;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.delete-warning ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+.avatar {
+    width: 80px;
+    height: 80px;
+    background: #E1D4C1;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 40px;
+    font-weight: bold;
+    color: #1a1a1a;
+}
